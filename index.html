@@ -1,0 +1,1125 @@
+
+
+<!--&lt;!&ndash;<!DOCTYPE html>&ndash;&gt;-->
+<!--&lt;!&ndash;<html lang="en">&ndash;&gt;-->
+<!--&lt;!&ndash;<head>&ndash;&gt;-->
+<!--&lt;!&ndash;  <meta charset="UTF-8">&ndash;&gt;-->
+<!--&lt;!&ndash;  <meta name="viewport" content="width=device-width, initial-scale=1.0">&ndash;&gt;-->
+<!--&lt;!&ndash;  <title>Glam by Dutchess</title>&ndash;&gt;-->
+<!--&lt;!&ndash;  <style>&ndash;&gt;-->
+<!--&lt;!&ndash;    body {&ndash;&gt;-->
+<!--&lt;!&ndash;      font-family: Arial, sans-serif;&ndash;&gt;-->
+<!--&lt;!&ndash;      margin: 0;&ndash;&gt;-->
+<!--&lt;!&ndash;      padding: 0;&ndash;&gt;-->
+<!--&lt;!&ndash;      line-height: 1.6;&ndash;&gt;-->
+<!--&lt;!&ndash;      color: #333;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    header {&ndash;&gt;-->
+<!--&lt;!&ndash;      background: #ffccd5;&ndash;&gt;-->
+<!--&lt;!&ndash;      padding: 20px;&ndash;&gt;-->
+<!--&lt;!&ndash;      text-align: center;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    header h1 {&ndash;&gt;-->
+<!--&lt;!&ndash;      margin: 0;&ndash;&gt;-->
+<!--&lt;!&ndash;      font-size: 2rem;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+<!--&lt;!&ndash;    .hero h2 {&ndash;&gt;-->
+<!--&lt;!&ndash;  animation: glow 3s infinite alternate;&ndash;&gt;-->
+<!--&lt;!&ndash;}&ndash;&gt;-->
+
+<!--&lt;!&ndash;@keyframes glow {&ndash;&gt;-->
+<!--&lt;!&ndash;  0% { color: #fff; text-shadow: 0 0 5px #ff4d6d; }&ndash;&gt;-->
+<!--&lt;!&ndash;  100% { color: #ff4d6d; text-shadow: 0 0 15px #fff; }&ndash;&gt;-->
+<!--&lt;!&ndash;}&ndash;&gt;-->
+
+
+<!--&lt;!&ndash;    nav a {&ndash;&gt;-->
+<!--&lt;!&ndash;      margin: 0 10px;&ndash;&gt;-->
+<!--&lt;!&ndash;      text-decoration: none;&ndash;&gt;-->
+<!--&lt;!&ndash;      color: #333;&ndash;&gt;-->
+<!--&lt;!&ndash;      font-weight: bold;&ndash;&gt;-->
+<!--&lt;!&ndash;      transition: color 0.3s, border-bottom 0.3s;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    nav a:hover {&ndash;&gt;-->
+<!--&lt;!&ndash;      color: #ff4d6d;&ndash;&gt;-->
+<!--&lt;!&ndash;      border-bottom: 2px solid #ff4d6d;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    .hero {&ndash;&gt;-->
+<!--&lt;!&ndash;      background: url("assets/images/imageA.jpeg") no-repeat center center/cover;&ndash;&gt;-->
+<!--&lt;!&ndash;      color: white;&ndash;&gt;-->
+<!--&lt;!&ndash;      text-align: center;&ndash;&gt;-->
+<!--&lt;!&ndash;      padding: 100px 20px;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    section {&ndash;&gt;-->
+<!--&lt;!&ndash;      padding: 40px 20px;&ndash;&gt;-->
+<!--&lt;!&ndash;      text-align: center;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    .service-list {&ndash;&gt;-->
+<!--&lt;!&ndash;      display: flex;&ndash;&gt;-->
+<!--&lt;!&ndash;      justify-content: center;&ndash;&gt;-->
+<!--&lt;!&ndash;      gap: 20px;&ndash;&gt;-->
+<!--&lt;!&ndash;      flex-wrap: wrap;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    /* Dropdown */&ndash;&gt;-->
+<!--&lt;!&ndash;    .dropdown-header {&ndash;&gt;-->
+<!--&lt;!&ndash;      display: flex;&ndash;&gt;-->
+<!--&lt;!&ndash;      justify-content: space-between;&ndash;&gt;-->
+<!--&lt;!&ndash;      align-items: center;&ndash;&gt;-->
+<!--&lt;!&ndash;      cursor: pointer;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    .arrow {&ndash;&gt;-->
+<!--&lt;!&ndash;      font-size: 14px;&ndash;&gt;-->
+<!--&lt;!&ndash;      transition: transform 0.3s;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    .dropdown-content {&ndash;&gt;-->
+<!--&lt;!&ndash;      display: none;&ndash;&gt;-->
+<!--&lt;!&ndash;      list-style: none;&ndash;&gt;-->
+<!--&lt;!&ndash;      padding: 10px 0 0;&ndash;&gt;-->
+<!--&lt;!&ndash;      margin: 0;&ndash;&gt;-->
+<!--&lt;!&ndash;      text-align: left;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    .dropdown-content li {&ndash;&gt;-->
+<!--&lt;!&ndash;      padding: 5px 0;&ndash;&gt;-->
+<!--&lt;!&ndash;      font-size: 14px;&ndash;&gt;-->
+<!--&lt;!&ndash;      color: #555;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    /* Show content when active */&ndash;&gt;-->
+<!--&lt;!&ndash;    .dropdown.active .dropdown-content {&ndash;&gt;-->
+<!--&lt;!&ndash;      display: block;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    .dropdown.active .arrow {&ndash;&gt;-->
+<!--&lt;!&ndash;      transform: rotate(180deg);&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    .service {&ndash;&gt;-->
+<!--&lt;!&ndash;      background: #ffe5ec;&ndash;&gt;-->
+<!--&lt;!&ndash;      padding: 20px;&ndash;&gt;-->
+<!--&lt;!&ndash;      border-radius: 10px;&ndash;&gt;-->
+<!--&lt;!&ndash;      width: 180px;&ndash;&gt;-->
+<!--&lt;!&ndash;      transition: transform 0.3s;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    .service:hover {&ndash;&gt;-->
+<!--&lt;!&ndash;      transform: scale(1.05);&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    /* Carousel */&ndash;&gt;-->
+<!--&lt;!&ndash;    .carousel {&ndash;&gt;-->
+<!--&lt;!&ndash;      position: relative;&ndash;&gt;-->
+<!--&lt;!&ndash;      width: 80%;&ndash;&gt;-->
+<!--&lt;!&ndash;      margin: auto;&ndash;&gt;-->
+<!--&lt;!&ndash;      overflow: hidden;&ndash;&gt;-->
+<!--&lt;!&ndash;      border-radius: 12px;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    .slides {&ndash;&gt;-->
+<!--&lt;!&ndash;      display: flex;&ndash;&gt;-->
+<!--&lt;!&ndash;      transition: transform 0.5s ease-in-out;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    .slides img {&ndash;&gt;-->
+<!--&lt;!&ndash;      width: 100%;&ndash;&gt;-->
+<!--&lt;!&ndash;      object-fit: cover;&ndash;&gt;-->
+<!--&lt;!&ndash;      max-height: 800px;&ndash;&gt;-->
+<!--&lt;!&ndash;      flex-shrink: 0;&ndash;&gt;-->
+<!--&lt;!&ndash;      border-radius: 12px;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    /* Arrows */&ndash;&gt;-->
+<!--&lt;!&ndash;    .prev, .next {&ndash;&gt;-->
+<!--&lt;!&ndash;      position: absolute;&ndash;&gt;-->
+<!--&lt;!&ndash;      top: 50%;&ndash;&gt;-->
+<!--&lt;!&ndash;      transform: translateY(-50%);&ndash;&gt;-->
+<!--&lt;!&ndash;      background: rgba(0,0,0,0.5);&ndash;&gt;-->
+<!--&lt;!&ndash;      color: white;&ndash;&gt;-->
+<!--&lt;!&ndash;      border: none;&ndash;&gt;-->
+<!--&lt;!&ndash;      font-size: 24px;&ndash;&gt;-->
+<!--&lt;!&ndash;      padding: 10px;&ndash;&gt;-->
+<!--&lt;!&ndash;      cursor: pointer;&ndash;&gt;-->
+<!--&lt;!&ndash;      border-radius: 50%;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    .prev { left: 10px; }&ndash;&gt;-->
+<!--&lt;!&ndash;    .next { right: 10px; }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    /* Dots */&ndash;&gt;-->
+<!--&lt;!&ndash;    .dots {&ndash;&gt;-->
+<!--&lt;!&ndash;      text-align: center;&ndash;&gt;-->
+<!--&lt;!&ndash;      margin-top: 10px;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    .dot {&ndash;&gt;-->
+<!--&lt;!&ndash;      display: inline-block;&ndash;&gt;-->
+<!--&lt;!&ndash;      height: 12px;&ndash;&gt;-->
+<!--&lt;!&ndash;      width: 12px;&ndash;&gt;-->
+<!--&lt;!&ndash;      margin: 4px;&ndash;&gt;-->
+<!--&lt;!&ndash;      background: #bbb;&ndash;&gt;-->
+<!--&lt;!&ndash;      border-radius: 50%;&ndash;&gt;-->
+<!--&lt;!&ndash;      cursor: pointer;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    .dot.active {&ndash;&gt;-->
+<!--&lt;!&ndash;      background: #ff4d6d;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    footer {&ndash;&gt;-->
+<!--&lt;!&ndash;      background: #ffccd5;&ndash;&gt;-->
+<!--&lt;!&ndash;      padding: 10px;&ndash;&gt;-->
+<!--&lt;!&ndash;      text-align: center;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    /* Smooth scroll */&ndash;&gt;-->
+<!--&lt;!&ndash;    html {&ndash;&gt;-->
+<!--&lt;!&ndash;      scroll-behavior: smooth;&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+<!--&lt;!&ndash;  </style>&ndash;&gt;-->
+<!--&lt;!&ndash;</head>&ndash;&gt;-->
+<!--&lt;!&ndash;<body>&ndash;&gt;-->
+<!--&lt;!&ndash;  &lt;!&ndash; Header &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;  <header>&ndash;&gt;-->
+<!--&lt;!&ndash;    <h1>✨ Glam by Dutchess ✨</h1>&ndash;&gt;-->
+<!--&lt;!&ndash;    <nav>&ndash;&gt;-->
+<!--&lt;!&ndash;      <a href="#services">Services</a>&ndash;&gt;-->
+<!--&lt;!&ndash;      <a href="#gallery">Gallery</a>&ndash;&gt;-->
+<!--&lt;!&ndash;      <a href="#contact">Contact</a>&ndash;&gt;-->
+<!--&lt;!&ndash;    </nav>&ndash;&gt;-->
+<!--&lt;!&ndash;  </header>&ndash;&gt;-->
+
+<!--&lt;!&ndash;  &lt;!&ndash; Hero &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;  <section class="hero">&ndash;&gt;-->
+<!--&lt;!&ndash;    <h2>Bringing out your inner beauty</h2>&ndash;&gt;-->
+<!--&lt;!&ndash;    <p>Makeup • Nails • Skincare • Hair</p>&ndash;&gt;-->
+<!--&lt;!&ndash;  </section>&ndash;&gt;-->
+
+<!--&lt;!&ndash;  &lt;!&ndash; Services &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;  <section id="services">&ndash;&gt;-->
+<!--&lt;!&ndash;    <h2>Our Services</h2>&ndash;&gt;-->
+<!--&lt;!&ndash;    <div class="service-list">&ndash;&gt;-->
+
+<!--&lt;!&ndash;      &lt;!&ndash; Makeup &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;      <div class="service">&ndash;&gt;-->
+<!--&lt;!&ndash;        💄 Makeup&ndash;&gt;-->
+<!--&lt;!&ndash;      </div>&ndash;&gt;-->
+
+<!--&lt;!&ndash;      &lt;!&ndash; Nails with dropdown &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;      <div class="service dropdown">&ndash;&gt;-->
+<!--&lt;!&ndash;        <div class="dropdown-header">&ndash;&gt;-->
+<!--&lt;!&ndash;          💅 Nails <span class="arrow">&#9662;</span>&ndash;&gt;-->
+<!--&lt;!&ndash;        </div>&ndash;&gt;-->
+<!--&lt;!&ndash;        <ul class="dropdown-content">&ndash;&gt;-->
+<!--&lt;!&ndash;          <li>Acrylics</li>&ndash;&gt;-->
+<!--&lt;!&ndash;          <li>Gel Nails</li>&ndash;&gt;-->
+<!--&lt;!&ndash;          <li>Tips</li>&ndash;&gt;-->
+<!--&lt;!&ndash;          <li>Manicure & Pedicure</li>&ndash;&gt;-->
+<!--&lt;!&ndash;        </ul>&ndash;&gt;-->
+<!--&lt;!&ndash;      </div>&ndash;&gt;-->
+
+<!--&lt;!&ndash;      &lt;!&ndash; Hair &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;      <div class="service">&ndash;&gt;-->
+<!--&lt;!&ndash;        💇 Hair Styling&ndash;&gt;-->
+<!--&lt;!&ndash;      </div>&ndash;&gt;-->
+
+<!--&lt;!&ndash;      &lt;!&ndash; Skincare &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;      <div class="service">&ndash;&gt;-->
+<!--&lt;!&ndash;        🌸 Skincare&ndash;&gt;-->
+<!--&lt;!&ndash;      </div>&ndash;&gt;-->
+<!--&lt;!&ndash;    </div>&ndash;&gt;-->
+<!--&lt;!&ndash;  </section>&ndash;&gt;-->
+
+<!--&lt;!&ndash;  &lt;!&ndash; Gallery Carousel &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;  <section id="gallery">&ndash;&gt;-->
+<!--&lt;!&ndash;    <h2>Gallery</h2>&ndash;&gt;-->
+<!--&lt;!&ndash;    <div class="carousel">&ndash;&gt;-->
+<!--&lt;!&ndash;      <div class="slides">&ndash;&gt;-->
+<!--&lt;!&ndash;        <img src="assets/images/imageA.jpeg" alt="Makeup look">&ndash;&gt;-->
+<!--&lt;!&ndash;        <img src="assets/images/imageB.jpeg" alt="Nail design">&ndash;&gt;-->
+<!--&lt;!&ndash;        <img src="assets/images/imageC.jpeg" alt="Hair styling">&ndash;&gt;-->
+<!--&lt;!&ndash;        <img src="assets/images/imageD.jpeg" alt="Skincare">&ndash;&gt;-->
+<!--&lt;!&ndash;      </div>&ndash;&gt;-->
+
+<!--&lt;!&ndash;      &lt;!&ndash; Arrows &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;      <button class="prev">&#10094;</button>&ndash;&gt;-->
+<!--&lt;!&ndash;      <button class="next">&#10095;</button>&ndash;&gt;-->
+
+<!--&lt;!&ndash;      &lt;!&ndash; Dots &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;      <div class="dots"></div>&ndash;&gt;-->
+<!--&lt;!&ndash;    </div>&ndash;&gt;-->
+<!--&lt;!&ndash;  </section>&ndash;&gt;-->
+
+<!--&lt;!&ndash;  &lt;!&ndash; Contact &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;  <section id="contact">&ndash;&gt;-->
+<!--&lt;!&ndash;    <h2>Contact Us</h2>&ndash;&gt;-->
+<!--&lt;!&ndash;    <p>📞 Phone: +254 7XX XXX XXX</p>&ndash;&gt;-->
+<!--&lt;!&ndash;    <p>📧 Email: glambydutchess@example.com</p>&ndash;&gt;-->
+<!--&lt;!&ndash;    <p>📷 Instagram: @glambydutchess</p>&ndash;&gt;-->
+<!--&lt;!&ndash;  </section>&ndash;&gt;-->
+
+<!--&lt;!&ndash;  &lt;!&ndash; Footer &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;  <footer>&ndash;&gt;-->
+<!--&lt;!&ndash;    <p>© 2025 Glam by Dutchess | All Rights Reserved</p>&ndash;&gt;-->
+<!--&lt;!&ndash;  </footer>&ndash;&gt;-->
+
+<!--&lt;!&ndash;  &lt;!&ndash; Carousel Script &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;  <script>&ndash;&gt;-->
+<!--&lt;!&ndash;    const slides = document.querySelector(".slides");&ndash;&gt;-->
+<!--&lt;!&ndash;    const images = slides.querySelectorAll("img");&ndash;&gt;-->
+<!--&lt;!&ndash;    const total = images.length;&ndash;&gt;-->
+<!--&lt;!&ndash;    let index = 0;&ndash;&gt;-->
+
+<!--&lt;!&ndash;    const prevBtn = document.querySelector(".prev");&ndash;&gt;-->
+<!--&lt;!&ndash;    const nextBtn = document.querySelector(".next");&ndash;&gt;-->
+<!--&lt;!&ndash;    const dotsContainer = document.querySelector(".dots");&ndash;&gt;-->
+
+<!--&lt;!&ndash;    // Create dots&ndash;&gt;-->
+<!--&lt;!&ndash;    images.forEach((_, i) => {&ndash;&gt;-->
+<!--&lt;!&ndash;      const dot = document.createElement("span");&ndash;&gt;-->
+<!--&lt;!&ndash;      dot.classList.add("dot");&ndash;&gt;-->
+<!--&lt;!&ndash;      if (i === 0) dot.classList.add("active");&ndash;&gt;-->
+<!--&lt;!&ndash;      dot.addEventListener("click", () => goToSlide(i));&ndash;&gt;-->
+<!--&lt;!&ndash;      dotsContainer.appendChild(dot);&ndash;&gt;-->
+<!--&lt;!&ndash;    });&ndash;&gt;-->
+
+<!--&lt;!&ndash;    const dots = document.querySelectorAll(".dot");&ndash;&gt;-->
+
+<!--&lt;!&ndash;    function updateCarousel() {&ndash;&gt;-->
+<!--&lt;!&ndash;      slides.style.transform = `translateX(-${index * 100}%)`;&ndash;&gt;-->
+<!--&lt;!&ndash;      dots.forEach(dot => dot.classList.remove("active"));&ndash;&gt;-->
+<!--&lt;!&ndash;      dots[index].classList.add("active");&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    function goToSlide(i) {&ndash;&gt;-->
+<!--&lt;!&ndash;      index = i;&ndash;&gt;-->
+<!--&lt;!&ndash;      updateCarousel();&ndash;&gt;-->
+<!--&lt;!&ndash;    }&ndash;&gt;-->
+
+<!--&lt;!&ndash;    prevBtn.addEventListener("click", () => {&ndash;&gt;-->
+<!--&lt;!&ndash;      index = (index - 1 + total) % total;&ndash;&gt;-->
+<!--&lt;!&ndash;      updateCarousel();&ndash;&gt;-->
+<!--&lt;!&ndash;    });&ndash;&gt;-->
+
+<!--&lt;!&ndash;    nextBtn.addEventListener("click", () => {&ndash;&gt;-->
+<!--&lt;!&ndash;      index = (index + 1) % total;&ndash;&gt;-->
+<!--&lt;!&ndash;      updateCarousel();&ndash;&gt;-->
+<!--&lt;!&ndash;    });&ndash;&gt;-->
+
+<!--&lt;!&ndash;    // Auto-slide&ndash;&gt;-->
+<!--&lt;!&ndash;    setInterval(() => {&ndash;&gt;-->
+<!--&lt;!&ndash;      index = (index + 1) % total;&ndash;&gt;-->
+<!--&lt;!&ndash;      updateCarousel();&ndash;&gt;-->
+<!--&lt;!&ndash;    }, 3000);&ndash;&gt;-->
+<!--&lt;!&ndash;  </script>&ndash;&gt;-->
+
+<!--&lt;!&ndash;  &lt;!&ndash; Dropdown Script &ndash;&gt;&ndash;&gt;-->
+<!--&lt;!&ndash;  <script>&ndash;&gt;-->
+<!--&lt;!&ndash;    const dropdowns = document.querySelectorAll(".dropdown");&ndash;&gt;-->
+<!--&lt;!&ndash;    dropdowns.forEach(drop => {&ndash;&gt;-->
+<!--&lt;!&ndash;      const header = drop.querySelector(".dropdown-header");&ndash;&gt;-->
+<!--&lt;!&ndash;      header.addEventListener("click", () => {&ndash;&gt;-->
+<!--&lt;!&ndash;        drop.classList.toggle("active");&ndash;&gt;-->
+<!--&lt;!&ndash;      });&ndash;&gt;-->
+<!--&lt;!&ndash;    });&ndash;&gt;-->
+<!--&lt;!&ndash;  </script>&ndash;&gt;-->
+<!--&lt;!&ndash;</body>&ndash;&gt;-->
+<!--&lt;!&ndash;</html>&ndash;&gt;-->
+
+<!--<!DOCTYPE html>-->
+<!--<html lang="en">-->
+<!--<head>-->
+<!--  <meta charset="UTF-8">-->
+<!--  <meta name="viewport" content="width=device-width, initial-scale=1.0">-->
+<!--  <title>Glam by Dutchess</title>-->
+<!--  <style>-->
+<!--    body {-->
+<!--      font-family: Arial, sans-serif;-->
+<!--      margin: 0;-->
+<!--      padding: 0;-->
+<!--      line-height: 1.6;-->
+<!--      color: #333;-->
+<!--    }-->
+
+<!--    header {-->
+<!--      background: #ffccd5;-->
+<!--      padding: 20px;-->
+<!--      text-align: center;-->
+<!--      position: sticky;-->
+<!--      top: 0;-->
+<!--      z-index: 1000;-->
+<!--    }-->
+
+<!--    header h1 {-->
+<!--      margin: 0;-->
+<!--      font-size: 2rem;-->
+<!--    }-->
+
+<!--    nav a {-->
+<!--      margin: 0 10px;-->
+<!--      text-decoration: none;-->
+<!--      color: #333;-->
+<!--      font-weight: bold;-->
+<!--      transition: color 0.3s, border-bottom 0.3s;-->
+<!--    }-->
+
+<!--    nav a:hover {-->
+<!--      color: #ff4d6d;-->
+<!--      border-bottom: 2px solid #ff4d6d;-->
+<!--    }-->
+
+<!--    .hero {-->
+<!--      background: url("assets/images/imageA.jpeg") no-repeat center center/cover;-->
+<!--      color: white;-->
+<!--      text-align: center;-->
+<!--      padding: 100px 20px;-->
+<!--    }-->
+
+<!--    .hero h2 {-->
+<!--      animation: glow 3s infinite alternate;-->
+<!--    }-->
+
+<!--    @keyframes glow {-->
+<!--      0% { color: #fff; text-shadow: 0 0 5px #ff4d6d; }-->
+<!--      100% { color: #ff4d6d; text-shadow: 0 0 15px #fff; }-->
+<!--    }-->
+
+<!--    .btn {-->
+<!--      display: inline-block;-->
+<!--      margin-top: 20px;-->
+<!--      padding: 12px 24px;-->
+<!--      background: #ff4d6d;-->
+<!--      color: white;-->
+<!--      font-weight: bold;-->
+<!--      text-decoration: none;-->
+<!--      border-radius: 30px;-->
+<!--      transition: 0.3s;-->
+<!--    }-->
+
+<!--    .btn:hover {-->
+<!--      background: #e63956;-->
+<!--      transform: scale(1.05);-->
+<!--    }-->
+
+<!--    section {-->
+<!--      padding: 40px 20px;-->
+<!--      text-align: center;-->
+<!--    }-->
+
+<!--    .service-list {-->
+<!--      display: flex;-->
+<!--      justify-content: center;-->
+<!--      gap: 20px;-->
+<!--      flex-wrap: wrap;-->
+<!--    }-->
+
+<!--    /* Dropdown */-->
+<!--    .dropdown-header {-->
+<!--      display: flex;-->
+<!--      justify-content: space-between;-->
+<!--      align-items: center;-->
+<!--      cursor: pointer;-->
+<!--    }-->
+
+<!--    .arrow {-->
+<!--      font-size: 14px;-->
+<!--      transition: transform 0.3s;-->
+<!--    }-->
+
+<!--    .dropdown-content {-->
+<!--      display: none;-->
+<!--      list-style: none;-->
+<!--      padding: 10px 0 0;-->
+<!--      margin: 0;-->
+<!--      text-align: left;-->
+<!--    }-->
+
+<!--    .dropdown-content li {-->
+<!--      padding: 5px 0;-->
+<!--      font-size: 14px;-->
+<!--      color: #555;-->
+<!--    }-->
+
+<!--    /* Show content when active */-->
+<!--    .dropdown.active .dropdown-content {-->
+<!--      display: block;-->
+<!--    }-->
+
+<!--    .dropdown.active .arrow {-->
+<!--      transform: rotate(180deg);-->
+<!--    }-->
+
+<!--    .service {-->
+<!--      background: #ffe5ec;-->
+<!--      padding: 20px;-->
+<!--      border-radius: 10px;-->
+<!--      width: 180px;-->
+<!--      transition: transform 0.3s;-->
+<!--    }-->
+
+<!--    .service:hover {-->
+<!--      transform: scale(1.05);-->
+<!--    }-->
+
+<!--    /* Carousel */-->
+<!--    .carousel {-->
+<!--      position: relative;-->
+<!--      width: 80%;-->
+<!--      margin: auto;-->
+<!--      overflow: hidden;-->
+<!--      border-radius: 12px;-->
+<!--    }-->
+
+<!--    .slides {-->
+<!--      display: flex;-->
+<!--      transition: transform 0.5s ease-in-out;-->
+<!--    }-->
+
+<!--    .slides img {-->
+<!--      width: 100%;-->
+<!--      object-fit: cover;-->
+<!--      max-height: 800px;-->
+<!--      flex-shrink: 0;-->
+<!--      border-radius: 12px;-->
+<!--      transition: transform 0.5s;-->
+<!--    }-->
+
+<!--    .slides img:hover {-->
+<!--      transform: scale(1.05);-->
+<!--    }-->
+
+<!--    /* Arrows */-->
+<!--    .prev, .next {-->
+<!--      position: absolute;-->
+<!--      top: 50%;-->
+<!--      transform: translateY(-50%);-->
+<!--      background: rgba(0,0,0,0.5);-->
+<!--      color: white;-->
+<!--      border: none;-->
+<!--      font-size: 24px;-->
+<!--      padding: 10px;-->
+<!--      cursor: pointer;-->
+<!--      border-radius: 50%;-->
+<!--    }-->
+
+<!--    .prev { left: 10px; }-->
+<!--    .next { right: 10px; }-->
+
+<!--    /* Dots */-->
+<!--    .dots {-->
+<!--      text-align: center;-->
+<!--      margin-top: 10px;-->
+<!--    }-->
+
+<!--    .dot {-->
+<!--      display: inline-block;-->
+<!--      height: 12px;-->
+<!--      width: 12px;-->
+<!--      margin: 4px;-->
+<!--      background: #bbb;-->
+<!--      border-radius: 50%;-->
+<!--      cursor: pointer;-->
+<!--    }-->
+
+<!--    .dot.active {-->
+<!--      background: #ff4d6d;-->
+<!--    }-->
+
+<!--    footer {-->
+<!--      background: #ffccd5;-->
+<!--      padding: 10px;-->
+<!--      text-align: center;-->
+<!--    }-->
+
+<!--    /* Smooth scroll */-->
+<!--    html {-->
+<!--      scroll-behavior: smooth;-->
+<!--    }-->
+
+<!--    /* Floating WhatsApp button */-->
+<!--    .whatsapp-float {-->
+<!--      position: fixed;-->
+<!--      bottom: 20px;-->
+<!--      right: 20px;-->
+<!--      background: #25D366;-->
+<!--      color: white;-->
+<!--      font-size: 24px;-->
+<!--      padding: 15px;-->
+<!--      border-radius: 50%;-->
+<!--      text-decoration: none;-->
+<!--      box-shadow: 0 2px 5px rgba(0,0,0,0.3);-->
+<!--      transition: transform 0.3s;-->
+<!--      z-index: 1000;-->
+<!--    }-->
+
+<!--    .whatsapp-float:hover {-->
+<!--      transform: scale(1.1);-->
+<!--    }-->
+<!--  </style>-->
+<!--</head>-->
+<!--<body>-->
+<!--  &lt;!&ndash; Header &ndash;&gt;-->
+<!--  <header>-->
+<!--    <h1>✨ Glam by Dutchess ✨</h1>-->
+<!--    <nav>-->
+<!--      <a href="#services">Services</a>-->
+<!--      <a href="#gallery">Gallery</a>-->
+<!--      <a href="#contact">Contact</a>-->
+<!--    </nav>-->
+<!--  </header>-->
+
+<!--  &lt;!&ndash; Hero &ndash;&gt;-->
+<!--  <section class="hero">-->
+<!--    <h2>Bringing out your inner beauty</h2>-->
+<!--    <p>Makeup • Nails • Skincare • Hair</p>-->
+<!--    <a href="https://wa.me/254715224976" class="btn">Book Appointment</a>-->
+<!--  </section>-->
+
+<!--  &lt;!&ndash; Services &ndash;&gt;-->
+<!--  <section id="services">-->
+<!--    <h2>Our Services</h2>-->
+<!--    <div class="service-list">-->
+
+<!--      &lt;!&ndash; Makeup &ndash;&gt;-->
+<!--      <div class="service">-->
+<!--        💄 Makeup-->
+<!--      </div>-->
+
+<!--      &lt;!&ndash; Nails with dropdown &ndash;&gt;-->
+<!--      <div class="service dropdown">-->
+<!--        <div class="dropdown-header">-->
+<!--          💅 Nails <span class="arrow">&#9662;</span>-->
+<!--        </div>-->
+<!--        <ul class="dropdown-content">-->
+<!--          <li>Acrylics</li>-->
+<!--          <li>Gel Nails</li>-->
+<!--          <li>Tips</li>-->
+<!--          <li>Manicure & Pedicure</li>-->
+<!--        </ul>-->
+<!--      </div>-->
+
+<!--      &lt;!&ndash; Hair &ndash;&gt;-->
+<!--      <div class="service">-->
+<!--        💇 Hair Styling-->
+<!--      </div>-->
+
+<!--      &lt;!&ndash; Skincare &ndash;&gt;-->
+<!--      <div class="service">-->
+<!--        🌸 Skincare-->
+<!--      </div>-->
+<!--    </div>-->
+<!--  </section>-->
+
+<!--  &lt;!&ndash; Gallery Carousel &ndash;&gt;-->
+<!--  <section id="gallery">-->
+<!--    <h2>Gallery</h2>-->
+<!--    <div class="carousel">-->
+<!--      <div class="slides">-->
+<!--        <img src="assets/images/imageA.jpeg" alt="Makeup look">-->
+<!--        <img src="assets/images/imageB.jpeg" alt="Nail design">-->
+<!--        <img src="assets/images/imageC.jpeg" alt="Hair styling">-->
+<!--        <img src="assets/images/imageD.jpeg" alt="Skincare">-->
+<!--      </div>-->
+
+<!--      &lt;!&ndash; Arrows &ndash;&gt;-->
+<!--      <button class="prev">&#10094;</button>-->
+<!--      <button class="next">&#10095;</button>-->
+
+<!--      &lt;!&ndash; Dots &ndash;&gt;-->
+<!--      <div class="dots"></div>-->
+<!--    </div>-->
+<!--  </section>-->
+
+<!--  &lt;!&ndash; Contact &ndash;&gt;-->
+<!--  <section id="contact">-->
+<!--    <h2>Contact Us</h2>-->
+<!--    <p>📞 Phone: +254 715224976</p>-->
+<!--    <p>📧 Email: glambydutchess@example.com</p>-->
+<!--    <p>📷 Instagram: @glambydutchess</p>-->
+<!--  </section>-->
+
+<!--  &lt;!&ndash; Footer &ndash;&gt;-->
+<!--  <footer>-->
+<!--    <p>© 2025 Glam by Dutchess | All Rights Reserved</p>-->
+<!--  </footer>-->
+
+<!--  &lt;!&ndash; Floating WhatsApp &ndash;&gt;-->
+<!--  <a href="https://wa.me/254712345678" class="whatsapp-float">💬</a>-->
+
+<!--  &lt;!&ndash; Carousel Script &ndash;&gt;-->
+<!--  <script>-->
+<!--    const slides = document.querySelector(".slides");-->
+<!--    const images = slides.querySelectorAll("img");-->
+<!--    const total = images.length;-->
+<!--    let index = 0;-->
+
+<!--    const prevBtn = document.querySelector(".prev");-->
+<!--    const nextBtn = document.querySelector(".next");-->
+<!--    const dotsContainer = document.querySelector(".dots");-->
+
+<!--    // Create dots-->
+<!--    images.forEach((_, i) => {-->
+<!--      const dot = document.createElement("span");-->
+<!--      dot.classList.add("dot");-->
+<!--      if (i === 0) dot.classList.add("active");-->
+<!--      dot.addEventListener("click", () => goToSlide(i));-->
+<!--      dotsContainer.appendChild(dot);-->
+<!--    });-->
+
+<!--    const dots = document.querySelectorAll(".dot");-->
+
+<!--    function updateCarousel() {-->
+<!--      slides.style.transform = `translateX(-${index * 100}%)`;-->
+<!--      dots.forEach(dot => dot.classList.remove("active"));-->
+<!--      dots[index].classList.add("active");-->
+<!--    }-->
+
+<!--    function goToSlide(i) {-->
+<!--      index = i;-->
+<!--      updateCarousel();-->
+<!--    }-->
+
+<!--    prevBtn.addEventListener("click", () => {-->
+<!--      index = (index - 1 + total) % total;-->
+<!--      updateCarousel();-->
+<!--    });-->
+
+<!--    nextBtn.addEventListener("click", () => {-->
+<!--      index = (index + 1) % total;-->
+<!--      updateCarousel();-->
+<!--    });-->
+
+<!--    // Auto-slide-->
+<!--    setInterval(() => {-->
+<!--      index = (index + 1) % total;-->
+<!--      updateCarousel();-->
+<!--    }, 3000);-->
+<!--  </script>-->
+
+<!--  &lt;!&ndash; Dropdown Script &ndash;&gt;-->
+<!--  <script>-->
+<!--    const dropdowns = document.querySelectorAll(".dropdown");-->
+<!--    dropdowns.forEach(drop => {-->
+<!--      const header = drop.querySelector(".dropdown-header");-->
+<!--      header.addEventListener("click", () => {-->
+<!--        drop.classList.toggle("active");-->
+<!--      });-->
+<!--    });-->
+<!--  </script>-->
+<!--</body>-->
+<!--</html>-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glam by Dutchess</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    header {
+      background: #ffccd5;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    nav {
+      margin-top: 10px;
+      position: relative;
+    }
+
+    nav .menu {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+    nav a:hover {
+     color: #ff4d6d;
+     text-decoration: underline;
+      transition: 0.3s;
+    }
+
+
+    /* Mobile menu */
+    .menu-toggle {
+      display: none;
+      font-size: 24px;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      nav .menu {
+        display: none;
+        flex-direction: column;
+        background: #ffe5ec;
+        padding: 10px;
+        border-radius: 8px;
+        margin-top: 10px;
+      }
+
+      nav .menu.show {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: inline-block;
+        position: absolute;
+        right: 20px;
+        top: -5px;
+      }
+    }
+
+    .hero {
+      background: url("assets/images/imageA.jpeg") no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h2 {
+      animation: glow 3s infinite alternate;
+    }
+
+    @keyframes glow {
+      0% { color: #fff; text-shadow: 0 0 5px #ff4d6d; }
+      100% { color: #ff4d6d; text-shadow: 0 0 15px #fff; }
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background: #ff4d6d;
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #e63956;
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .service-list {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    /* Dropdown */
+    .dropdown-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .arrow {
+      font-size: 14px;
+      transition: transform 0.3s;
+    }
+
+    .dropdown-content {
+      display: none;
+      list-style: none;
+      padding: 10px 0 0;
+      margin: 0;
+      text-align: left;
+    }
+
+    .dropdown-content li {
+      padding: 5px 0;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .dropdown.active .dropdown-content {
+      display: block;
+    }
+
+    .dropdown.active .arrow {
+      transform: rotate(180deg);
+    }
+
+    .service {
+      background: #ffe5ec;
+      padding: 20px;
+      border-radius: 10px;
+      width: 150px;
+    }
+
+    /* Carousel */
+    .carousel {
+      position: relative;
+      width: 80%;
+      margin: auto;
+      overflow: hidden;
+      border-radius: 12px;
+    }
+
+    .slides {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+    }
+
+    .slides img {
+      width: 100%;
+      object-fit: cover;
+      max-height: 900px;
+      flex-shrink: 0;
+      border-radius: 12px;
+    }
+
+    .slides img:hover {
+      transform: scale(1.05);
+      transition: transform 0.4s;
+    }
+
+    .prev, .next {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0,0,0,0.5);
+      color: white;
+      border: none;
+      font-size: 24px;
+      padding: 10px;
+      cursor: pointer;
+      border-radius: 50%;
+    }
+
+    .prev { left: 10px; }
+    .next { right: 10px; }
+
+    .dots {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .dot {
+      display: inline-block;
+      height: 12px;
+      width: 12px;
+      margin: 4px;
+      background: #bbb;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
+    .dot.active {
+      background: #ff4d6d;
+    }
+
+    footer {
+      background: #ffccd5;
+      padding: 10px;
+      text-align: center;
+    }
+
+    /* Floating WhatsApp Button */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      font-size: 24px;
+      padding: 15px;
+      border-radius: 50%;
+      text-decoration: none;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+      z-index: 1000;
+    }
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>✨ Glam by Dutchess ✨</h1>
+    <nav>
+      <span class="menu-toggle">☰</span>
+      <div class="menu">
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Bringing out your inner beauty</h2>
+    <p>Makeup • Nails • Skincare • Hair</p>
+    <a href="https://wa.me/254715224976" class="btn">Book Appointment</a>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="service-list">
+
+      <div class="service">💄 Makeup</div>
+
+      <div class="service dropdown">
+        <div class="dropdown-header">
+          💅 Nails <span class="arrow">&#9662;</span>
+        </div>
+        <ul class="dropdown-content">
+          <li>Acrylics</li>
+          <li>Gel Nails</li>
+          <li>Tips</li>
+          <li>Manicure & Pedicure</li>
+        </ul>
+      </div>
+
+      <div class="service">💇 Hair Styling</div>
+      <div class="service">🌸 Skincare</div>
+    </div>
+  </section>
+
+  <!-- Gallery Carousel -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="carousel">
+      <div class="slides">
+        <img src="assets/images/imageA.jpeg" alt="Makeup look">
+        <img src="assets/images/imageB.jpeg" alt="Nail design">
+        <img src="assets/images/imageC.jpeg" alt="Hair styling">
+        <img src="assets/images/imageD.jpeg" alt="Skincare">
+      </div>
+
+      <button class="prev">&#10094;</button>
+      <button class="next">&#10095;</button>
+
+      <div class="dots"></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📞 Phone: +254 715 224 976</p>
+    <p>📧 Email: glambydutchess@example.com</p>
+    <p>📷 Instagram: @glambydutchess</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Glam by Dutchess | All Rights Reserved</p>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/2547XXXXXXXX" class="whatsapp-float">💬</a>
+
+  <!-- Carousel Script -->
+  <script>
+    const slides = document.querySelector(".slides");
+    const images = slides.querySelectorAll("img");
+    const total = images.length;
+    let index = 0;
+
+    const prevBtn = document.querySelector(".prev");
+    const nextBtn = document.querySelector(".next");
+    const dotsContainer = document.querySelector(".dots");
+
+    images.forEach((_, i) => {
+      const dot = document.createElement("span");
+      dot.classList.add("dot");
+      if (i === 0) dot.classList.add("active");
+      dot.addEventListener("click", () => goToSlide(i));
+      dotsContainer.appendChild(dot);
+    });
+
+    const dots = document.querySelectorAll(".dot");
+
+    function updateCarousel() {
+      slides.style.transform = `translateX(-${index * 100}%)`;
+      dots.forEach(dot => dot.classList.remove("active"));
+      dots[index].classList.add("active");
+    }
+
+    function goToSlide(i) {
+      index = i;
+      updateCarousel();
+    }
+
+    prevBtn.addEventListener("click", () => {
+      index = (index - 1 + total) % total;
+      updateCarousel();
+    });
+
+    nextBtn.addEventListener("click", () => {
+      index = (index + 1) % total;
+      updateCarousel();
+    });
+
+    setInterval(() => {
+      index = (index + 1) % total;
+      updateCarousel();
+    }, 3000);
+  </script>
+
+  <!-- Dropdown Script -->
+  <script>
+    const dropdowns = document.querySelectorAll(".dropdown");
+    dropdowns.forEach(drop => {
+      const header = drop.querySelector(".dropdown-header");
+      header.addEventListener("click", () => {
+        drop.classList.toggle("active");
+      });
+    });
+  </script>
+
+  <!-- Mobile Menu Script -->
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const menu = document.querySelector('nav .menu');
+
+    menuToggle.addEventListener('click', () => {
+      menu.classList.toggle('show');
+    });
+  </script>
+</body>
+</html>
+
+
